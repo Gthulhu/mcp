@@ -1,0 +1,25 @@
+{
+  "mcp": {
+    "publicKeyPath": "/home/ian/gthulhu-mcp/config/jwt_public_key.pem",
+    "debug": false,
+    "timeout": 30000
+  },
+  "api": {
+    "baseUrl": "http://localhost:8080",
+    "apiToken": "replace-with-token",
+    "timeout": 5000,
+    "maxRetries": 3,
+    "retryDelay": 1000,
+    "enableLogging": false
+  },
+  "logging": {
+    "level": "info",
+    "console": true,
+    "file": true,
+    "json": false,
+    "logDir": "logs",
+    "maxSize": "20MB",
+    "maxFiles": 5,
+    "service": "gthulhu-mcp-server"
+  }
+}
